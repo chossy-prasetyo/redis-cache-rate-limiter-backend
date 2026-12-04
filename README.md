@@ -43,7 +43,7 @@ $ npm run dev
 ## Additional Detail
 
 - you can run performance test with k6 at /test directory (k6 installed required)
-- `$ k6 run src/k6-test-query.js`
+- `$ k6 run test/k6-test-query.js`
 - that script tests category api
 - see different api performance with or without cache (see api logic at src/category/category-service.js)
 - about rate limiter, it installed for authenticated api, at src/middleware/auth-middleware.js
