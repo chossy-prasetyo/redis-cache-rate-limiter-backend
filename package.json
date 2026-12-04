@@ -1,0 +1,25 @@
+{
+  "name": "be-redis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./src/mian.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/main.js",
+    "start": "node src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^6.4.1",
+    "express": "^4.21.2",
+    "ioredis": "^6.0.0",
+    "prisma": "^6.4.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "nodemon": "^3.1.14"
+  }
+}

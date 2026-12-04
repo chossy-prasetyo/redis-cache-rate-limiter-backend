@@ -1,0 +1,148 @@
+-- =========================================
+-- PARENT CATEGORIES (10)
+-- =========================================
+INSERT INTO categories (id, name, parent_id) VALUES
+('elektronik', 'Elektronik', NULL),
+('fashion-pria', 'Fashion Pria', NULL),
+('fashion-wanita', 'Fashion Wanita', NULL),
+('rumah-tangga', 'Rumah Tangga', NULL),
+('kesehatan-kecantikan', 'Kesehatan & Kecantikan', NULL),
+('olahraga-outdoor', 'Olahraga & Outdoor', NULL),
+('otomotif', 'Otomotif', NULL),
+('makanan-minuman', 'Makanan & Minuman', NULL),
+('ibu-bayi', 'Ibu & Bayi', NULL),
+('hobi-koleksi', 'Hobi & Koleksi', NULL);
+
+-- =========================================
+-- CHILDREN CATEGORIES (100)
+-- =========================================
+
+-- Elektronik
+INSERT INTO categories (id, name, parent_id) VALUES
+('elektronik-smartphone', 'Smartphone', 'elektronik'),
+('elektronik-laptop', 'Laptop', 'elektronik'),
+('elektronik-tablet', 'Tablet', 'elektronik'),
+('elektronik-televisi', 'Televisi', 'elektronik'),
+('elektronik-kamera', 'Kamera', 'elektronik'),
+('elektronik-headphone-earphone', 'Headphone & Earphone', 'elektronik'),
+('elektronik-speaker', 'Speaker', 'elektronik'),
+('elektronik-smartwatch', 'Smartwatch', 'elektronik'),
+('elektronik-konsol-game', 'Konsol Game', 'elektronik'),
+('elektronik-aksesoris-komputer', 'Aksesoris Komputer', 'elektronik');
+
+-- Fashion Pria
+INSERT INTO categories (id, name, parent_id) VALUES
+('fashion-pria-kemeja', 'Kemeja', 'fashion-pria'),
+('fashion-pria-kaos', 'Kaos', 'fashion-pria'),
+('fashion-pria-celana-panjang', 'Celana Panjang', 'fashion-pria'),
+('fashion-pria-jaket', 'Jaket', 'fashion-pria'),
+('fashion-pria-sepatu', 'Sepatu Pria', 'fashion-pria'),
+('fashion-pria-sandal', 'Sandal Pria', 'fashion-pria'),
+('fashion-pria-tas', 'Tas Pria', 'fashion-pria'),
+('fashion-pria-jam-tangan', 'Jam Tangan Pria', 'fashion-pria'),
+('fashion-pria-topi', 'Topi', 'fashion-pria'),
+('fashion-pria-ikat-pinggang', 'Ikat Pinggang', 'fashion-pria');
+
+-- Fashion Wanita
+INSERT INTO categories (id, name, parent_id) VALUES
+('fashion-wanita-dress', 'Dress', 'fashion-wanita'),
+('fashion-wanita-blouse', 'Blouse', 'fashion-wanita'),
+('fashion-wanita-hijab', 'Hijab', 'fashion-wanita'),
+('fashion-wanita-rok', 'Rok', 'fashion-wanita'),
+('fashion-wanita-celana', 'Celana Wanita', 'fashion-wanita'),
+('fashion-wanita-sepatu', 'Sepatu Wanita', 'fashion-wanita'),
+('fashion-wanita-tas', 'Tas Wanita', 'fashion-wanita'),
+('fashion-wanita-perhiasan', 'Perhiasan', 'fashion-wanita'),
+('fashion-wanita-jam-tangan', 'Jam Tangan Wanita', 'fashion-wanita'),
+('fashion-wanita-gamis', 'Gamis', 'fashion-wanita');
+
+-- Rumah Tangga
+INSERT INTO categories (id, name, parent_id) VALUES
+('rumah-tangga-perabot-dapur', 'Perabot Dapur', 'rumah-tangga'),
+('rumah-tangga-peralatan-makan', 'Peralatan Makan', 'rumah-tangga'),
+('rumah-tangga-furniture', 'Furniture', 'rumah-tangga'),
+('rumah-tangga-dekorasi', 'Dekorasi Rumah', 'rumah-tangga'),
+('rumah-tangga-peralatan-kebersihan', 'Peralatan Kebersihan', 'rumah-tangga'),
+('rumah-tangga-lampu', 'Lampu', 'rumah-tangga'),
+('rumah-tangga-perlengkapan-tidur', 'Perlengkapan Tidur', 'rumah-tangga'),
+('rumah-tangga-perlengkapan-kamar-mandi', 'Perlengkapan Kamar Mandi', 'rumah-tangga'),
+('rumah-tangga-elektronik-rumah', 'Elektronik Rumah', 'rumah-tangga'),
+('rumah-tangga-peralatan-taman', 'Peralatan Taman', 'rumah-tangga');
+
+-- Kesehatan & Kecantikan
+INSERT INTO categories (id, name, parent_id) VALUES
+('kesehatan-kecantikan-perawatan-wajah', 'Perawatan Wajah', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-perawatan-rambut', 'Perawatan Rambut', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-make-up', 'Make Up', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-parfum', 'Parfum', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-vitamin-suplemen', 'Vitamin & Suplemen', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-alat-kesehatan', 'Alat Kesehatan', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-perawatan-tubuh', 'Perawatan Tubuh', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-perawatan-gigi', 'Perawatan Gigi', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-masker-kesehatan', 'Masker Kesehatan', 'kesehatan-kecantikan'),
+('kesehatan-kecantikan-perawatan-kuku', 'Perawatan Kuku', 'kesehatan-kecantikan');
+
+-- Olahraga & Outdoor
+INSERT INTO categories (id, name, parent_id) VALUES
+('olahraga-outdoor-sepatu', 'Sepatu Olahraga', 'olahraga-outdoor'),
+('olahraga-outdoor-pakaian', 'Pakaian Olahraga', 'olahraga-outdoor'),
+('olahraga-outdoor-sepeda', 'Sepeda', 'olahraga-outdoor'),
+('olahraga-outdoor-alat-fitness', 'Alat Fitness', 'olahraga-outdoor'),
+('olahraga-outdoor-camping', 'Perlengkapan Camping', 'olahraga-outdoor'),
+('olahraga-outdoor-mendaki', 'Perlengkapan Mendaki', 'olahraga-outdoor'),
+('olahraga-outdoor-renang', 'Perlengkapan Renang', 'olahraga-outdoor'),
+('olahraga-outdoor-futsal', 'Perlengkapan Futsal', 'olahraga-outdoor'),
+('olahraga-outdoor-badminton', 'Perlengkapan Badminton', 'olahraga-outdoor'),
+('olahraga-outdoor-memancing', 'Perlengkapan Memancing', 'olahraga-outdoor');
+
+-- Otomotif
+INSERT INTO categories (id, name, parent_id) VALUES
+('otomotif-aksesoris-mobil', 'Aksesoris Mobil', 'otomotif'),
+('otomotif-aksesoris-motor', 'Aksesoris Motor', 'otomotif'),
+('otomotif-helm', 'Helm', 'otomotif'),
+('otomotif-oli-pelumas', 'Oli & Pelumas', 'otomotif'),
+('otomotif-ban', 'Ban', 'otomotif'),
+('otomotif-aki', 'Aki', 'otomotif'),
+('otomotif-sparepart-mobil', 'Sparepart Mobil', 'otomotif'),
+('otomotif-sparepart-motor', 'Sparepart Motor', 'otomotif'),
+('otomotif-perawatan-kendaraan', 'Perawatan Kendaraan', 'otomotif'),
+('otomotif-audio-mobil', 'Audio Mobil', 'otomotif');
+
+-- Makanan & Minuman
+INSERT INTO categories (id, name, parent_id) VALUES
+('makanan-minuman-makanan-ringan', 'Makanan Ringan', 'makanan-minuman'),
+('makanan-minuman-mie-pasta', 'Mie & Pasta', 'makanan-minuman'),
+('makanan-minuman-beras-sembako', 'Beras & Sembako', 'makanan-minuman'),
+('makanan-minuman-kopi', 'Kopi', 'makanan-minuman'),
+('makanan-minuman-teh', 'Teh', 'makanan-minuman'),
+('makanan-minuman-minuman-kemasan', 'Minuman Kemasan', 'makanan-minuman'),
+('makanan-minuman-bumbu-dapur', 'Bumbu Dapur', 'makanan-minuman'),
+('makanan-minuman-susu', 'Susu', 'makanan-minuman'),
+('makanan-minuman-makanan-beku', 'Makanan Beku', 'makanan-minuman'),
+('makanan-minuman-roti-kue', 'Roti & Kue', 'makanan-minuman');
+
+-- Ibu & Bayi
+INSERT INTO categories (id, name, parent_id) VALUES
+('ibu-bayi-popok', 'Popok Bayi', 'ibu-bayi'),
+('ibu-bayi-susu-formula', 'Susu Formula', 'ibu-bayi'),
+('ibu-bayi-pakaian', 'Pakaian Bayi', 'ibu-bayi'),
+('ibu-bayi-perlengkapan-menyusui', 'Perlengkapan Menyusui', 'ibu-bayi'),
+('ibu-bayi-stroller', 'Stroller', 'ibu-bayi'),
+('ibu-bayi-mainan', 'Mainan Bayi', 'ibu-bayi'),
+('ibu-bayi-perlengkapan-makan', 'Perlengkapan Makan Bayi', 'ibu-bayi'),
+('ibu-bayi-perawatan', 'Perawatan Bayi', 'ibu-bayi'),
+('ibu-bayi-tas', 'Tas Bayi', 'ibu-bayi'),
+('ibu-bayi-ibu-hamil', 'Perlengkapan Ibu Hamil', 'ibu-bayi');
+
+-- Hobi & Koleksi
+INSERT INTO categories (id, name, parent_id) VALUES
+('hobi-koleksi-buku', 'Buku', 'hobi-koleksi'),
+('hobi-koleksi-alat-musik', 'Alat Musik', 'hobi-koleksi'),
+('hobi-koleksi-action-figure', 'Action Figure', 'hobi-koleksi'),
+('hobi-koleksi-alat-lukis', 'Alat Lukis', 'hobi-koleksi'),
+('hobi-koleksi-puzzle', 'Puzzle', 'hobi-koleksi'),
+('hobi-koleksi-board-game', 'Board Game', 'hobi-koleksi'),
+('hobi-koleksi-perangko', 'Koleksi Perangko', 'hobi-koleksi'),
+('hobi-koleksi-model-kit', 'Model Kit', 'hobi-koleksi'),
+('hobi-koleksi-jahit-rajut', 'Alat Jahit & Rajut', 'hobi-koleksi'),
+('hobi-koleksi-tanaman-hias', 'Tanaman Hias', 'hobi-koleksi');
