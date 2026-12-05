@@ -19,7 +19,7 @@ Endpoint : GET /api/hello
 Headers :
 - Authorization : token
 
-## Setup Project
+## Project Setup
 
 ```bash
 # install dependencies
